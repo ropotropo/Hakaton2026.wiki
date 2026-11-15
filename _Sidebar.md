@@ -12,4 +12,4 @@
 
 * [Play the game](https://ropotropo.github.io/Hakaton2026/kinetic-core/)
 * [Submitted PDF](https://github.com/ropotropo/Hakaton2026/blob/codex/final-presentations/presentation/Kinetic-Core-EN.pdf)
-* [Video — being revised](https://ropotropo.github.io/Kinetic-Core-2026/demo/)
+* [Gameplay film](https://ropotropo.github.io/Hakaton2026/demo/)

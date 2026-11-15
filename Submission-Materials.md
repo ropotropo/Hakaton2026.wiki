@@ -12,11 +12,11 @@ The [presentation source](https://github.com/ropotropo/Hakaton2026/tree/codex/fi
 
 ## Video: one link, replaceable file
 
-**[Open the current published gameplay film](https://ropotropo.github.io/Kinetic-Core-2026/demo/)**
+**[Open the current published gameplay film](https://ropotropo.github.io/Hakaton2026/demo/)**
 
-A video revision is in progress. The stable viewer is hosted by the publication repository. Replacing its published media at the same path keeps the viewer link unchanged. Update that publication and its notes when the new edit is ready; this documentation does not upload or overwrite video.
+The completed film is available through this repository’s configured stable viewer. Replacing its published media at the same path keeps the viewer link unchanged. Update that publication and its notes when the new edit is ready; this documentation does not upload or overwrite video.
 
-The [video notes](https://github.com/ropotropo/Kinetic-Core-2026/blob/main/presentation/video/README.md) should be updated with the replacement. Do not infer an uninterrupted Earth–Moon flight or a successful docking capture from a montage of separate exercises. Repository cleanup does not modify or freeze the video files.
+The [video notes](https://github.com/ropotropo/Hakaton2026/blob/codex/final-presentations/presentation/video/README.md) should be updated with the replacement. Do not infer an uninterrupted Earth–Moon flight or a successful docking capture from a montage of separate exercises. Repository cleanup does not modify or freeze the video files.
 
 ## Authorship and provenance
 

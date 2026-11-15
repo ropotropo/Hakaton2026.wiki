@@ -13,12 +13,13 @@ Kinetic Core is a playable spaceflight and spacecraft-design prototype. Players 
 | Start here | Link |
 | --- | --- |
 | Play | **[Open the browser game](https://ropotropo.github.io/Hakaton2026/kinetic-core/)** |
-| Submitted presentation | **[English PDF — original link](https://github.com/ropotropo/Hakaton2026/blob/codex/final-presentations/presentation/Kinetic-Core-EN.pdf)** |
+| Presentation | **[English PDF in this repository](https://github.com/ropotropo/Hakaton2026/blob/codex/final-presentations/presentation/Kinetic-Core-EN.pdf)** |
+| Original submitted presentation | [Exact URL already sent to the judges](https://github.com/ropotropo/Hakaton2026/blob/codex/final-presentations/presentation/Kinetic-Core-EN.pdf) |
 | Current game source | [v0.4.4 source snapshot](https://github.com/ropotropo/Hakaton2026/tree/codex/author-installers) |
-| Gameplay film | [Current published video](https://ropotropo.github.io/Kinetic-Core-2026/demo/) — a revision is in progress |
+| Gameplay film | [Current published video](https://ropotropo.github.io/Hakaton2026/demo/) — completed film, maintained separately |
 | Downloads | [Portable game and Windows/Android previews](https://github.com/ropotropo/Hakaton2026/releases/tag/v0.4.4) |
 
-The game's current version is **v0.4.4, a development preview**. The original submitted PDF is preserved. The film is maintained separately behind the publication repository’s stable video viewer, so its media can be replaced without changing the link. Its current recording notes describe what each shot actually demonstrates.
+The game's current version is **v0.4.4, a development preview**. The original submitted PDF is preserved. The film is maintained separately behind a stable video viewer, so its media can be replaced without changing the link. Its current recording notes describe what each shot actually demonstrates.
 
 ## Explore the project
 
